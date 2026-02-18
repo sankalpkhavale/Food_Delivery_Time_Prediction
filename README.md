@@ -66,11 +66,4 @@ The optimized regression model demonstrates strong predictive capability in esti
 - Implement ensemble learning models  
 - Add model monitoring and performance tracking  
 
----
 
-# 🔥 Resume Bullet Points (Use This Exactly)
-
-- Developed an end-to-end machine learning regression model to predict food delivery time using advanced feature engineering and optimized hyperparameter tuning.  
-- Implemented preprocessing pipelines including categorical encoding and missing value handling to improve predictive performance.  
-- Evaluated model performance using MAE, RMSE, and R² metrics to ensure reliable and business-relevant time estimation.  
-- Designed a reproducible ML workflow supporting logistics optimization and operational efficiency use cases.
